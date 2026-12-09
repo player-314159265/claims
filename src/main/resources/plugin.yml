@@ -1,0 +1,6 @@
+name: claims
+version: '$1.0'
+
+main: net.flsmpplugins.claims.Claims
+api-version: '26.3'
+load: POSTWORLD
